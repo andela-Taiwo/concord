@@ -1,0 +1,13 @@
+# Scenario defaults for the fault harness.
+[cluster]
+nodes = 3
+election_timeout_min_ms = 150
+election_timeout_max_ms = 300
+heartbeat_ms = 50
+
+[network]
+latency_ms = 5
+drop_rate = 0.0
+
+[simulator]
+seed = 42
