@@ -7,7 +7,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(env_prefix="RAFTKV_", env_file=".env", extra="ignore")
+    model_config = SettingsConfigDict(env_prefix="CONCORD_", env_file=".env", extra="ignore")
 
     node_id: str = "n1"
     election_timeout_min_ms: int = Field(default=150, ge=1)

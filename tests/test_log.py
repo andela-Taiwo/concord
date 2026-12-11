@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from raftkv.log import Log
+from concord.log import Log
 
 
 def log_with(*terms: int) -> Log:

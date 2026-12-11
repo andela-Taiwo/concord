@@ -19,7 +19,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from enum import StrEnum
 
-from raftkv.log import Log
+from concord.log import Log
 
 
 class Role(StrEnum):

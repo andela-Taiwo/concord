@@ -7,8 +7,8 @@ preceding entry matches.
 
 from __future__ import annotations
 
-from raftkv.log import Log
-from raftkv.node import AppendEntries, Node, RequestVote, Role
+from concord.log import Log
+from concord.node import AppendEntries, Node, RequestVote, Role
 
 
 def node(*, term: int = 1, voted_for: str | None = None, log_terms: tuple[int, ...] = ()) -> Node:
